@@ -3287,78 +3287,6 @@
     "남민철": {
       "records": [
         {
-          "date": "2026-05-29T05:14:38",
-          "placement": 1,
-          "turn": 14,
-          "tier": 6,
-          "board": [
-            {
-              "name": "슌(어린이)",
-              "baseId": "shun",
-              "atk": 21,
-              "hp": 15,
-              "tier": 6,
-              "kw": [
-                "ranged",
-                "shield"
-              ],
-              "isSkin": true,
-              "img": "Shun_(Kid).png",
-              "school": "산해경"
-            },
-            {
-              "name": "키키",
-              "baseId": "shanhai_kiki",
-              "atk": 17,
-              "hp": 23,
-              "tier": 7,
-              "kw": [
-                "ambush",
-                "taunt"
-              ],
-              "isSkin": false,
-              "img": "unique/Kiki.png",
-              "school": "산해경"
-            },
-            {
-              "name": "레이죠(사복)",
-              "baseId": "reijo",
-              "atk": 9,
-              "hp": 5,
-              "tier": 3,
-              "kw": [
-                "windfury",
-                "pierce"
-              ],
-              "isSkin": true,
-              "img": "Reijo_(Casual).png",
-              "school": "산해경"
-            },
-            {
-              "name": "루미(어린이)",
-              "baseId": "rumi",
-              "atk": 11,
-              "hp": 13,
-              "tier": 5,
-              "kw": [],
-              "isSkin": true,
-              "img": "Rumi_(Kid).png",
-              "school": "산해경"
-            },
-            {
-              "name": "린",
-              "baseId": "lin",
-              "atk": 8,
-              "hp": 8,
-              "tier": 6,
-              "kw": [],
-              "isSkin": false,
-              "img": "Lin.png",
-              "school": "총학생회"
-            }
-          ]
-        },
-        {
           "date": "2026-05-29T12:53:39",
           "placement": 1,
           "turn": 17,
@@ -3984,26 +3912,99 @@
               "school": "트리니티"
             }
           ]
+        },
+        {
+          "date": "2026-12-21T01:23:54",
+          "placement": 1,
+          "turn": 14,
+          "tier": 6,
+          "board": [
+            {
+              "name": "말쿠트",
+              "baseId": "millennium_malkuth",
+              "atk": 10,
+              "hp": 20,
+              "tier": 7,
+              "kw": [
+                "shield",
+                "preemptive",
+                "windfury",
+                "reborn"
+              ],
+              "isSkin": false,
+              "img": "unique/Millennium_Malkuth.png",
+              "school": "밀레니엄"
+            },
+            {
+              "name": "시즈코(수영복)",
+              "baseId": "shizuko",
+              "atk": 11,
+              "hp": 13,
+              "tier": 5,
+              "kw": [],
+              "isSkin": true,
+              "img": "Shizuko_(Swimsuit).png",
+              "school": "백귀야행"
+            },
+            {
+              "name": "시즈코",
+              "baseId": "shizuko",
+              "atk": 5,
+              "hp": 6,
+              "tier": 5,
+              "kw": [],
+              "isSkin": false,
+              "img": "Shizuko.png",
+              "school": "백귀야행"
+            },
+            {
+              "name": "유즈(메이드)",
+              "baseId": "yuzu",
+              "atk": 5,
+              "hp": 7,
+              "tier": 2,
+              "kw": [],
+              "isSkin": true,
+              "img": "Yuzu_(Maid).png",
+              "school": "밀레니엄"
+            },
+            {
+              "name": "토키(바니걸)",
+              "baseId": "toki",
+              "atk": 15,
+              "hp": 17,
+              "tier": 2,
+              "kw": [
+                "survive",
+                "taunt",
+                "shield",
+                "windfury"
+              ],
+              "isSkin": true,
+              "img": "Toki_(Bunny_Girl).png",
+              "school": "밀레니엄"
+            }
+          ]
         }
       ],
-      "points": 477,
+      "points": 494,
       "questState": {
         "daily": {
           "date": "2026-12-21",
           "quests": [
             {
               "id": "discover3",
+              "progress": 4,
+              "completed": true
+            },
+            {
+              "id": "hyakkiyako10",
               "progress": 2,
               "completed": false
             },
             {
-              "id": "hyakkiyako10",
-              "progress": 0,
-              "completed": false
-            },
-            {
               "id": "gehenna10",
-              "progress": 0,
+              "progress": 2,
               "completed": false
             }
           ],
@@ -4014,17 +4015,17 @@
           "quests": [
             {
               "id": "hidden_win",
-              "progress": 0,
-              "completed": false
+              "progress": 1,
+              "completed": true
             },
             {
               "id": "skin10",
-              "progress": 0,
+              "progress": 2,
               "completed": false
             },
             {
               "id": "play10",
-              "progress": 1,
+              "progress": 2,
               "completed": false
             }
           ]
@@ -4113,12 +4114,12 @@
       "rank": {
         "tier": 0,
         "stars": 0,
-        "streak": 0,
-        "legendPoints": 39
+        "streak": 1,
+        "legendPoints": 40
       },
-      "totalGames": 56,
-      "totalWins": 52,
-      "totalFirsts": 45,
+      "totalGames": 57,
+      "totalWins": 53,
+      "totalFirsts": 46,
       "starterEnigmaGranted": true
     },
     "킹갓프리소울": {
