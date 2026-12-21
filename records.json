@@ -3977,15 +3977,15 @@
       "points": 475,
       "questState": {
         "daily": {
-          "date": "2026-10-29",
+          "date": "2026-12-21",
           "quests": [
             {
-              "id": "millennium10",
+              "id": "discover3",
               "progress": 0,
               "completed": false
             },
             {
-              "id": "discover3",
+              "id": "hyakkiyako10",
               "progress": 0,
               "completed": false
             },
@@ -3998,20 +3998,20 @@
           "rerolled": false
         },
         "weekly": {
-          "weekStart": "2026-10-26",
+          "weekStart": "2026-12-21",
           "quests": [
             {
-              "id": "play10",
-              "progress": 2,
+              "id": "hidden_win",
+              "progress": 0,
               "completed": false
             },
             {
-              "id": "hidden_win",
-              "progress": 1,
-              "completed": true
+              "id": "skin10",
+              "progress": 0,
+              "completed": false
             },
             {
-              "id": "skin10",
+              "id": "play10",
               "progress": 0,
               "completed": false
             }
@@ -4026,7 +4026,7 @@
             }
           ]
         },
-        "_lastLoginDate": "2026-10-29"
+        "_lastLoginDate": "2026-12-21"
       },
       "recruitedTier7": [
         "trinity_mika",
